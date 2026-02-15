@@ -1,0 +1,5 @@
+D:/Code/PasswordManager/build/CMakeFiles/PasswordManager.dir
+D:/Code/PasswordManager/build/CMakeFiles/edit_cache.dir
+D:/Code/PasswordManager/build/CMakeFiles/rebuild_cache.dir
+D:/Code/PasswordManager/build/CMakeFiles/PasswordManager_autogen_timestamp_deps.dir
+D:/Code/PasswordManager/build/CMakeFiles/PasswordManager_autogen.dir

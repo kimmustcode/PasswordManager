@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/Code/PasswordManager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DSODIUM_STATIC -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/PasswordManager.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PasswordManager.dir\\PasswordManager_autogen\\mocs_compilation.cpp.obj -c D:\\Code\\PasswordManager\\build\\PasswordManager_autogen\\mocs_compilation.cpp",
+  "file": "D:/Code/PasswordManager/build/PasswordManager_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/PasswordManager_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/Code/PasswordManager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DSODIUM_STATIC -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/PasswordManager.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PasswordManager.dir\\src\\main.cpp.obj -c D:\\Code\\PasswordManager\\src\\main.cpp",
+  "file": "D:/Code/PasswordManager/src/main.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Code/PasswordManager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DSODIUM_STATIC -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/PasswordManager.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PasswordManager.dir\\src\\core\\generator.cpp.obj -c D:\\Code\\PasswordManager\\src\\core\\generator.cpp",
+  "file": "D:/Code/PasswordManager/src/core/generator.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/src/core/generator.cpp.obj"
+},
+{
+  "directory": "D:/Code/PasswordManager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DSODIUM_STATIC -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/PasswordManager.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PasswordManager.dir\\src\\core\\encryption.cpp.obj -c D:\\Code\\PasswordManager\\src\\core\\encryption.cpp",
+  "file": "D:/Code/PasswordManager/src/core/encryption.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/src/core/encryption.cpp.obj"
+},
+{
+  "directory": "D:/Code/PasswordManager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DSODIUM_STATIC -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/PasswordManager.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PasswordManager.dir\\src\\database\\database.cpp.obj -c D:\\Code\\PasswordManager\\src\\database\\database.cpp",
+  "file": "D:/Code/PasswordManager/src/database/database.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/src/database/database.cpp.obj"
+}
+]
