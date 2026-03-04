@@ -293,6 +293,12 @@
 			"MU",
 			"M7KQ2GL7XF/moc_database.cpp",
 			null
+		],
+		[
+			"D:/Code/PasswordManager/src/ui/mainwindow.h",
+			"MU",
+			"YPKJ5OE7LN/moc_mainwindow.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -372,7 +378,8 @@
 		[ "D:/Code/PasswordManager/src/core/encryption.cpp", "MU", null ],
 		[ "D:/Code/PasswordManager/src/core/generator.cpp", "MU", null ],
 		[ "D:/Code/PasswordManager/src/database/database.cpp", "MU", null ],
-		[ "D:/Code/PasswordManager/src/main.cpp", "MU", null ]
+		[ "D:/Code/PasswordManager/src/main.cpp", "MU", null ],
+		[ "D:/Code/PasswordManager/src/ui/mainwindow.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

@@ -274,6 +274,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\PasswordManager.dir\build.make CMakeFiles/PasswordManager.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/ui/mainwindow.obj: src/ui/mainwindow.cpp.obj
+.PHONY : src/ui/mainwindow.obj
+
+# target to build an object file
+src/ui/mainwindow.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\PasswordManager.dir\build.make CMakeFiles/PasswordManager.dir/src/ui/mainwindow.cpp.obj
+.PHONY : src/ui/mainwindow.cpp.obj
+
+src/ui/mainwindow.i: src/ui/mainwindow.cpp.i
+.PHONY : src/ui/mainwindow.i
+
+# target to preprocess a source file
+src/ui/mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\PasswordManager.dir\build.make CMakeFiles/PasswordManager.dir/src/ui/mainwindow.cpp.i
+.PHONY : src/ui/mainwindow.cpp.i
+
+src/ui/mainwindow.s: src/ui/mainwindow.cpp.s
+.PHONY : src/ui/mainwindow.s
+
+# target to generate assembly for a file
+src/ui/mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\PasswordManager.dir\build.make CMakeFiles/PasswordManager.dir/src/ui/mainwindow.cpp.s
+.PHONY : src/ui/mainwindow.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -300,6 +324,9 @@ help:
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
+	@echo ... src/ui/mainwindow.obj
+	@echo ... src/ui/mainwindow.i
+	@echo ... src/ui/mainwindow.s
 .PHONY : help
 
 

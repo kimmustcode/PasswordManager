@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/PasswordManager.dir/src/database/database.cpp.obj.d"
   "CMakeFiles/PasswordManager.dir/src/main.cpp.obj"
   "CMakeFiles/PasswordManager.dir/src/main.cpp.obj.d"
+  "CMakeFiles/PasswordManager.dir/src/ui/mainwindow.cpp.obj"
+  "CMakeFiles/PasswordManager.dir/src/ui/mainwindow.cpp.obj.d"
   "CMakeFiles/PasswordManager_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/PasswordManager_autogen.dir/ParseCache.txt"
   "PasswordManager_autogen"

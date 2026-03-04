@@ -23,6 +23,7 @@ add_executable(PasswordManager
     src/core/generator.cpp 
     src/core/encryption.cpp
     src/database/database.cpp
+    src/ui/mainwindow.cpp
 )
 
 # Link the Qt6 libraries to your app
